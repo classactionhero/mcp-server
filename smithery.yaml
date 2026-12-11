@@ -1,0 +1,5 @@
+# smithery.yaml — Class Action Hero MCP server (hosted / remote)
+# The server runs at the endpoint below; Smithery scans tools/list itself.
+startCommand:
+  type: url
+  url: "https://mcp.classactionhero.app/"
