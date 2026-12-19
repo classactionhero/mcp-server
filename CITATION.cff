@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Class Action Hero Open Settlements Dataset"
+type: dataset
+authors:
+  - name: "Class Action Hero"
+    email: "press@classactionhero.app"
+    website: "https://classactionhero.app"
+abstract: "Every open U.S. class action settlement currently accepting claims, tracked with deadlines, fund amounts, eligibility criteria, proof requirements, and official claim URLs. Fund figures are total settlement funds, never per person payout estimates."
+keywords:
+  - class action
+  - settlements
+  - consumer rights
+  - legal data
+  - open data
+license: CC-BY-4.0
+doi: 10.5281/zenodo.23463525
+url: "https://classactionhero.app/api/"
+repository-code: "https://github.com/classactionhero/open-settlements-dataset"
+preferred-citation:
+  type: dataset
+  title: "Class Action Hero Open Settlements Dataset"
+  authors:
+    - name: "Class Action Hero"
+  doi: 10.5281/zenodo.23463525
+  url: "https://classactionhero.app/api/"
+  license: CC-BY-4.0

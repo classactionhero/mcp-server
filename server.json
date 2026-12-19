@@ -1,1 +1,18 @@
-{"$schema":"https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json","description":"Open U.S. class action settlements: deadlines, funds, and whether closed cases have paid.","name":"app.classactionhero/mcp","remotes":[{"type":"streamable-http","url":"https://mcp.classactionhero.app/"}],"title":"Class Action Hero","version":"1.0.0","websiteUrl":"https://classactionhero.app/"}
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.classactionhero/mcp",
+  "title": "Class Action Hero",
+  "description": "Open U.S. class action settlements: deadlines, funds, and whether closed cases have paid.",
+  "version": "1.1.1",
+  "websiteUrl": "https://classactionhero.app/",
+  "repository": {
+    "url": "https://github.com/classactionhero/mcp-server",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.classactionhero.app/"
+    }
+  ]
+}

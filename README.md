@@ -4,7 +4,9 @@ A Model Context Protocol (MCP) server for the Class Action Hero open dataset of 
 
 The server is hosted. There is nothing to install and no API key is needed for the free tools.
 
-**Endpoint:** https://mcp.classactionhero.app/ (Streamable HTTP, JSON-RPC 2.0, MCP protocol 2025-03-26)
+**Endpoint:** https://mcp.classactionhero.app/ (Streamable HTTP, JSON-RPC 2.0, MCP protocols 2025-11-25, 2025-06-18, 2025-03-26)
+
+**Registry:** `app.classactionhero/mcp` in the official MCP Registry, version 1.1.1.
 
 ## Connect
 
@@ -37,23 +39,34 @@ Health check: `GET https://mcp.classactionhero.app/health`
 | `list_closing_soon` | List open settlements whose claim deadline falls within the next N days (Pacific time), soonest first. Only settlements with a dated deadline are included. |
 | `list_closed_settlements` | List closed settlements from the archive, optionally filtered by keyword. Each result includes the payment stage from Payment Watch when the case is tracked there. |
 | `get_payout_status` | Get the payment status of one closed settlement by slug: current stage, announced payment date if any, and when it was last checked. |
+| `check_breach` | Check whether a company or breach is tied to an open settlement or a tracked data breach case. |
+| `verify_settlement_site` | Verify a settlement by name or official claim site URL against the open and closed dataset. Built for "is this settlement website legit" checks. |
+| `check_eligibility` | Match a plain description of what someone bought, used, or had happen against open settlements. Full depth with a Pro API key. |
 
-All five tools are free. The data updates daily.
+All tools are read only. The live dataset behind them is refreshed several times a day. Current counts are published at https://classactionhero.app/api/stats-snapshot.json and the tracker itself is at https://classactionhero.app/.
 
 ## The dataset
 
-- 337 open settlements, $5.90B in published settlement funds
-- 254 closed settlements tracked through payout
-- Every row carries a deadline, proof requirement, administrator, and official claim link
-- Companion research: "Most Eligible People Never File" (SocArXiv), on how notice and deadline design keep claim rates low
+- Every open U.S. settlement currently accepting claims, plus closed settlements tracked through payout
+- Every row carries a deadline, proof requirement, administrator, and official claim link where published
+- Fund figures are total settlement funds, never per person payout estimates
+- Companion research: "Most Eligible People Never File", on how notice and deadline design keep claim rates low. DOI: 10.5281/zenodo.25392744
 
 Full dataset, bulk downloads, and a REST API: https://classactionhero.app/api/
+Free API key (1,000 requests/day): https://classactionhero.app/api/#free-key
+Dataset mirror repo: https://github.com/classactionhero/open-settlements-dataset
+Hugging Face mirror: https://huggingface.co/datasets/classactionhero/open-settlements
+Kaggle mirror: https://www.kaggle.com/datasets/class-action-hero/class-action-hero-open-settlements-dataset
 
 ## License
 
-The settlement data served by this server is published by Class Action Hero under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Attribution: "Data via Class Action Hero — https://classactionhero.app". Dataset DOI: 10.5281/zenodo.23463525.
+The settlement data served by this server is published by Class Action Hero under the Creative Commons Attribution 4.0 International License (CC BY 4.0), including commercial use with attribution. Attribution: "Data via Class Action Hero — https://classactionhero.app". Dataset DOI: 10.5281/zenodo.23463525.
 
 Server code: see the LICENSE file in this repo.
+
+## Citation
+
+Class Action Hero. Open Settlements Dataset (continuously updated). DOI: 10.5281/zenodo.23463525. https://classactionhero.app/api/
 
 ## Contact
 
