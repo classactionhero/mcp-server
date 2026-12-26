@@ -73,26 +73,3 @@ Class Action Hero. Open Settlements Dataset (continuously updated). DOI: 10.5281
 ## Contact
 
 Class Action Hero · press@classactionhero.app · https://classactionhero.app
-
-- Fund figures are total settlement funds, never per person payout estimates
-- Companion research: "Most Eligible People Never File", on how notice and deadline design keep claim rates low. DOI: 10.5281/zenodo.25392744
-
-Full dataset, bulk downloads, and a REST API: https://classactionhero.app/api/
-Free API key (1,000 requests/day): https://classactionhero.app/api/#free-key
-Dataset mirror repo: https://github.com/classactionhero/open-settlements-dataset
-Hugging Face mirror: https://huggingface.co/datasets/classactionhero/open-settlements
-Kaggle mirror: https://www.kaggle.com/datasets/class-action-hero/class-action-hero-open-settlements-dataset
-
-## License
-
-The settlement data served by this server is published by Class Action Hero under the Creative Commons Attribution 4.0 International License (CC BY 4.0), including commercial use with attribution. Attribution: "Data via Class Action Hero — https://classactionhero.app". Dataset DOI: 10.5281/zenodo.23463525.
-
-Server code: see the LICENSE file in this repo.
-
-## Citation
-
-Class Action Hero. Open Settlements Dataset (continuously updated). DOI: 10.5281/zenodo.23463525. https://classactionhero.app/api/
-
-## Contact
-
-Class Action Hero · press@classactionhero.app · https://classactionhero.app
