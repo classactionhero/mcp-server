@@ -60,6 +60,31 @@ Kaggle mirror: https://www.kaggle.com/datasets/class-action-hero/class-action-he
 
 ## License
 
+Two licenses, split by what they cover:
+
+- **Code and MCP connection files: MIT.** The server code and the public MCP connection files in this repository, including `server.json`, `glama.json`, and `smithery.yaml`, are released under the MIT License. See the [LICENSE](LICENSE) file in this repo.
+- **Settlement data: CC BY 4.0.** The settlement data served by this server is published by Class Action Hero under the Creative Commons Attribution 4.0 International License (CC BY 4.0), including commercial use with attribution. Attribution: "Data via Class Action Hero — https://classactionhero.app". Dataset DOI: 10.5281/zenodo.23463525.
+- **Hosted implementation: private.** The production server at mcp.classactionhero.app is hosted by Class Action Hero. Its implementation is not in this repository and remains proprietary. The MIT License covers only the files in this repo.
+
+## Citation
+
+Class Action Hero. Open Settlements Dataset (continuously updated). DOI: 10.5281/zenodo.23463525. https://classactionhero.app/api/
+
+## Contact
+
+Class Action Hero · press@classactionhero.app · https://classactionhero.app
+
+- Fund figures are total settlement funds, never per person payout estimates
+- Companion research: "Most Eligible People Never File", on how notice and deadline design keep claim rates low. DOI: 10.5281/zenodo.25392744
+
+Full dataset, bulk downloads, and a REST API: https://classactionhero.app/api/
+Free API key (1,000 requests/day): https://classactionhero.app/api/#free-key
+Dataset mirror repo: https://github.com/classactionhero/open-settlements-dataset
+Hugging Face mirror: https://huggingface.co/datasets/classactionhero/open-settlements
+Kaggle mirror: https://www.kaggle.com/datasets/class-action-hero/class-action-hero-open-settlements-dataset
+
+## License
+
 The settlement data served by this server is published by Class Action Hero under the Creative Commons Attribution 4.0 International License (CC BY 4.0), including commercial use with attribution. Attribution: "Data via Class Action Hero — https://classactionhero.app". Dataset DOI: 10.5281/zenodo.23463525.
 
 Server code: see the LICENSE file in this repo.
