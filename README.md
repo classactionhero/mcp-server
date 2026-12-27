@@ -6,7 +6,7 @@ The server is hosted. There is nothing to install and no API key is needed for t
 
 **Endpoint:** https://mcp.classactionhero.app/ (Streamable HTTP, JSON-RPC 2.0, MCP protocols 2025-11-25, 2025-06-18, 2025-03-26)
 
-**Registry:** `app.classactionhero/mcp` in the official MCP Registry, version 1.1.1.
+**Registry:** `app.classactionhero/mcp` in the official MCP Registry, version 1.3.0.
 
 ## Connect
 
@@ -37,10 +37,13 @@ Health check: `GET https://mcp.classactionhero.app/health`
 | `search_settlements` | Search open U.S. class action settlements by keyword (matches name, eligibility text, and administrator). Returns matching settlements with deadlines, funds, and official claim links. |
 | `get_settlement` | Get one settlement by its Class Action Hero slug (the id used in classactionhero.app/s/<slug>/ URLs). Searches open settlements first, then the closed archive; closed results include payment stage when known. |
 | `list_closing_soon` | List open settlements whose claim deadline falls within the next N days (Pacific time), soonest first. Only settlements with a dated deadline are included. |
+| `list_closing_this_week` | List open settlements whose claim deadline falls within the next 7 days (Pacific time), soonest first. Only settlements with a dated deadline are included. |
+| `list_no_proof_settlements` | List the open settlements that require no proof at all: the claim form is the whole requirement, with no documents, notice ID, or roster check. The strict anyone-can-file set. |
 | `list_closed_settlements` | List closed settlements from the archive, optionally filtered by keyword. Each result includes the payment stage from Payment Watch when the case is tracked there. |
 | `get_payout_status` | Get the payment status of one closed settlement by slug: current stage, announced payment date if any, and when it was last checked. |
 | `check_breach` | Check whether a company or breach is tied to an open settlement or a tracked data breach case. |
 | `verify_settlement_site` | Verify a settlement by name or official claim site URL against the open and closed dataset. Built for "is this settlement website legit" checks. |
+| `get_claim_kit` | Everything needed to file one settlement claim in one call: deadline and days left, who qualifies, what proof is required, the official claim URL, administrator contact, court and case number when known, and a short filing checklist. |
 | `check_eligibility` | Match a plain description of what someone bought, used, or had happen against open settlements. Full depth with a Pro API key. |
 
 All tools are read only. The live dataset behind them is refreshed several times a day. Current counts are published at https://classactionhero.app/api/stats-snapshot.json and the tracker itself is at https://classactionhero.app/.
