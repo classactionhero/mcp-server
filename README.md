@@ -8,9 +8,13 @@ The server is hosted. There is nothing to install and no API key is needed for t
 
 **Registry:** `app.classactionhero/mcp` in the official MCP Registry, version 1.3.0.
 
-## Connect
+## Connect in your client
 
-Add the remote server to any MCP client that supports streamable HTTP:
+The server is remote, so every client below connects to the same URL: `https://mcp.classactionhero.app/`
+
+### Cursor
+
+Add to `~/.cursor/mcp.json` (or `.cursor/mcp.json` in a project):
 
 ```json
 {
@@ -22,7 +26,71 @@ Add the remote server to any MCP client that supports streamable HTTP:
 }
 ```
 
-Claude Code:
+### VS Code
+
+Add to `.vscode/mcp.json` in a workspace. VS Code uses the `servers` key, not `mcpServers`:
+
+```json
+{
+  "servers": {
+    "class-action-hero": {
+      "type": "http",
+      "url": "https://mcp.classactionhero.app/"
+    }
+  }
+}
+```
+
+### Windsurf
+
+Add to the Windsurf MCP config file, `mcp_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "class-action-hero": {
+      "url": "https://mcp.classactionhero.app/"
+    }
+  }
+}
+```
+
+### Claude Desktop
+
+No config file needed: in Claude, open Customize, then Connectors, then Add, then Add custom connector, and paste `https://mcp.classactionhero.app/`. It then works in Claude Desktop and on the web.
+
+Claude Desktop's config file only runs local servers, so a config-file setup needs the `mcp-remote` bridge. Add to `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "class-action-hero": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://mcp.classactionhero.app/"]
+    }
+  }
+}
+```
+
+### ChatGPT
+
+No config file: in ChatGPT, open the Plugins page, select the plus button, then Add custom MCP server, enter the name Class Action Hero and the server URL `https://mcp.classactionhero.app/`, then Create as a plugin.
+
+### Gemini CLI
+
+Add to `~/.gemini/settings.json`. Gemini CLI uses `httpUrl` for Streamable HTTP servers (`url` is its SSE field):
+
+```json
+{
+  "mcpServers": {
+    "class-action-hero": {
+      "httpUrl": "https://mcp.classactionhero.app/"
+    }
+  }
+}
+```
+
+### Claude Code
 
 ```bash
 claude mcp add --transport http class-action-hero https://mcp.classactionhero.app/
