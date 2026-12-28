@@ -2,4 +2,4 @@
 # The server runs at the endpoint below; Smithery scans tools/list itself.
 startCommand:
   type: url
-  url: "https://mcp.classactionhero.app/"
+  url: "https://mcp.classactionhero.app/mcp"
