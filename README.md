@@ -4,15 +4,15 @@ A Model Context Protocol (MCP) server for the Class Action Hero open dataset of 
 
 The server is hosted. There is nothing to install and no API key is needed for the free tools.
 
-**Endpoint:** https://mcp.classactionhero.app/ (Streamable HTTP, JSON-RPC 2.0, MCP protocols 2025-11-25, 2025-06-18, 2025-03-26)
+**Endpoint:** https://mcp.classactionhero.app/mcp (Streamable HTTP, JSON-RPC 2.0, MCP protocols 2025-11-25, 2025-06-18, 2025-03-26)
 
-**Registry:** `app.classactionhero/mcp` in the official MCP Registry, version 1.3.0.
+**Registry:** `app.classactionhero/mcp` in the official MCP Registry, version 1.3.1.
 
 **Pro:** higher limits, the delta feed, and deadline alerts, with a self-serve dashboard: https://classactionhero.app/api/?ref=github
 
 ## Connect in your client
 
-The server is remote, so every client below connects to the same URL: `https://mcp.classactionhero.app/`
+The server is remote, so every client below connects to the same URL: `https://mcp.classactionhero.app/mcp`
 
 ### Cursor
 
@@ -22,7 +22,7 @@ Add to `~/.cursor/mcp.json` (or `.cursor/mcp.json` in a project):
 {
   "mcpServers": {
     "class-action-hero": {
-      "url": "https://mcp.classactionhero.app/"
+      "url": "https://mcp.classactionhero.app/mcp"
     }
   }
 }
@@ -37,7 +37,7 @@ Add to `.vscode/mcp.json` in a workspace. VS Code uses the `servers` key, not `m
   "servers": {
     "class-action-hero": {
       "type": "http",
-      "url": "https://mcp.classactionhero.app/"
+      "url": "https://mcp.classactionhero.app/mcp"
     }
   }
 }
@@ -51,7 +51,7 @@ Add to the Windsurf MCP config file, `mcp_config.json`:
 {
   "mcpServers": {
     "class-action-hero": {
-      "url": "https://mcp.classactionhero.app/"
+      "url": "https://mcp.classactionhero.app/mcp"
     }
   }
 }
@@ -59,7 +59,7 @@ Add to the Windsurf MCP config file, `mcp_config.json`:
 
 ### Claude Desktop
 
-No config file needed: in Claude, open Customize, then Connectors, then Add, then Add custom connector, and paste `https://mcp.classactionhero.app/`. It then works in Claude Desktop and on the web.
+No config file needed: in Claude, open Customize, then Connectors, then Add, then Add custom connector, and paste `https://mcp.classactionhero.app/mcp`. It then works in Claude Desktop and on the web.
 
 Claude Desktop's config file only runs local servers, so a config-file setup needs the `mcp-remote` bridge. Add to `claude_desktop_config.json`:
 
@@ -68,7 +68,7 @@ Claude Desktop's config file only runs local servers, so a config-file setup nee
   "mcpServers": {
     "class-action-hero": {
       "command": "npx",
-      "args": ["-y", "mcp-remote", "https://mcp.classactionhero.app/"]
+      "args": ["-y", "mcp-remote", "https://mcp.classactionhero.app/mcp"]
     }
   }
 }
@@ -76,7 +76,7 @@ Claude Desktop's config file only runs local servers, so a config-file setup nee
 
 ### ChatGPT
 
-No config file: in ChatGPT, open the Plugins page, select the plus button, then Add custom MCP server, enter the name Class Action Hero and the server URL `https://mcp.classactionhero.app/`, then Create as a plugin.
+No config file: in ChatGPT, open the Plugins page, select the plus button, then Add custom MCP server, enter the name Class Action Hero and the server URL `https://mcp.classactionhero.app/mcp`, then Create as a plugin.
 
 ### Gemini CLI
 
@@ -86,7 +86,7 @@ Add to `~/.gemini/settings.json`. Gemini CLI uses `httpUrl` for Streamable HTTP 
 {
   "mcpServers": {
     "class-action-hero": {
-      "httpUrl": "https://mcp.classactionhero.app/"
+      "httpUrl": "https://mcp.classactionhero.app/mcp"
     }
   }
 }
@@ -95,7 +95,7 @@ Add to `~/.gemini/settings.json`. Gemini CLI uses `httpUrl` for Streamable HTTP 
 ### Claude Code
 
 ```bash
-claude mcp add --transport http class-action-hero https://mcp.classactionhero.app/
+claude mcp add --transport http class-action-hero https://mcp.classactionhero.app/mcp
 ```
 
 Health check: `GET https://mcp.classactionhero.app/health`
