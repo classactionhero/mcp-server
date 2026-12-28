@@ -8,6 +8,8 @@ The server is hosted. There is nothing to install and no API key is needed for t
 
 **Registry:** `app.classactionhero/mcp` in the official MCP Registry, version 1.3.0.
 
+**Pro:** higher limits, the delta feed, and deadline alerts, with a self-serve dashboard: https://classactionhero.app/api/?ref=github
+
 ## Connect in your client
 
 The server is remote, so every client below connects to the same URL: `https://mcp.classactionhero.app/`
