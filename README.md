@@ -6,7 +6,7 @@ The server is hosted. There is nothing to install and no API key is needed for t
 
 **Endpoint:** https://mcp.classactionhero.app/mcp (Streamable HTTP, JSON-RPC 2.0, MCP protocols 2025-11-25, 2025-06-18, 2025-03-26)
 
-**Registry:** `app.classactionhero/mcp` in the official MCP Registry, version 1.3.1.
+**Registry:** `app.classactionhero/mcp` in the official MCP Registry, version 1.4.0.
 
 **Pro:** higher limits, the delta feed, and deadline alerts, with a self-serve dashboard: https://classactionhero.app/api/?ref=github
 
@@ -115,6 +115,7 @@ Health check: `GET https://mcp.classactionhero.app/health`
 | `verify_settlement_site` | Verify a settlement by name or official claim site URL against the open and closed dataset. Built for "is this settlement website legit" checks. |
 | `get_claim_kit` | Everything needed to file one settlement claim in one call: deadline and days left, who qualifies, what proof is required, the official claim URL, administrator contact, court and case number when known, and a short filing checklist. |
 | `check_eligibility` | Match a plain description of what someone bought, used, or had happen against open settlements. Full depth with a Pro API key. |
+| `get_changes` | **Paid.** Requires a Pro-or-higher API key. Returns the dataset change record since a date you give it: additions, corrections, deadline moves, and closures, with old and new values. Callers without a paid key get a short message saying the tool is part of the paid tiers. |
 
 All tools are read only. The live dataset behind them is refreshed several times a day. Current counts are published at https://classactionhero.app/api/stats-snapshot.json and the tracker itself is at https://classactionhero.app/.
 
